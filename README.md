@@ -2,8 +2,6 @@
 
 A clean and simple e-commerce store built with Next.js and Tailwind CSS.
 
-## Live Link
-
 
 ## Getting Started
 
